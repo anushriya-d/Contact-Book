@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Rohit kudiwal",
+        "phone": "859721",
+        "email": "rohitabc@hotmail.com",
+        "address": "43, baker street, london"
+    },
+    {
+        "id": 2,
+        "name": "Alia Sharma",
+        "phone": "7532694",
+        "email": "aliash@hotmail.com",
+        "address": "34, edwin colony,london"
+    }
+]
